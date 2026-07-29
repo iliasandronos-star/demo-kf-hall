@@ -1,0 +1,34 @@
+Photo credits — trainer-sthenos (ΣΘΕΝΟΣ Personal Training)
+=============================================================
+
+hero-neon-rig.jpg
+  Photographer: foad shariyati
+  Source: https://www.pexels.com/photo/dimly-lit-modern-gym-with-equipment-reflection-29392546/
+  License: Pexels License (free for commercial use)
+  Note: portrait-orientation source (1600x2400) used as the hero's right-panel
+  photo with object-position tuned to favour the neon strip + equipment band;
+  duotone (grayscale + green/cyan wash) applied to remove the source's red
+  accent lighting and match the site palette.
+
+boxing-silhouette.jpg
+  Photographer: Ron Lach
+  Source: https://www.pexels.com/photo/silhouette-of-person-in-boxing-gym-8736743/
+  License: Pexels License (free for commercial use)
+
+dumbbell-rack.jpg
+  Photographer: Eduardo Cano Photo Co.
+  Source: https://unsplash.com/photos/black-dumbbells-on-black-metal-rack-7ltjONcH_mI
+  License: Unsplash License (free for commercial use)
+
+barbell-press.jpg
+  Photographer: Marius Aholou
+  Source: https://www.pexels.com/photo/a-man-using-barbell-11433060/
+  License: Pexels License (free for commercial use)
+
+battle-ropes.jpg
+  Photographer: Vitaly Gariev
+  Source: https://unsplash.com/photos/woman-exercising-with-battle-ropes-in-gym-0dUkfS8KOxg
+  License: Unsplash License (free for commercial use)
+  Note: source photo is bright with pink/blue tones; duotone treatment
+  (grayscale + green/cyan wash, same shared .photo component as all other
+  images on this site) pulls it into the dark neon palette.
